@@ -42,6 +42,7 @@
 * If load/unload commands are enabled this will open a dedicated filament change menu
 * From the menu you can choose to load, unload, or change filament based on M600/M701/M702 commands
 * The change filament option is also available from the tune menu
+#### Note: This is disabled entirely in the precompiled firmware due to configuration requirements
 
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Filament%20Change.jpg)
 
