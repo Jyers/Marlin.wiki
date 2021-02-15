@@ -60,15 +60,9 @@
 
 
 #### ~ Manual Mesh Leveling ~
-* Manual mesh leveling uses marlins bilinear leveling coupled with the probe manually option
+* Manual mesh leveling allows for the creation of a leveling mesh using the nozzle rather than a probe
+* It uses marlins bilinear leveling coupled with the probe manually option
 * If these setting are configured the info tile on the main menu will be replace with the leveling menu
 * The leveling menu allows you to adjust the Z position for each point in the grid to create a leveling mesh
 
-
-***
-
-
-#### ~ Park on Pause ~
-* If enabled the printer will retract, raise and park the print head on a pause event from the lcd
-* Note that the heater will stay on until the heater timeout for a pause is reached
-* While paused the tune menu is still fully available if needed
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Mesh%20Leveling.jpg)
