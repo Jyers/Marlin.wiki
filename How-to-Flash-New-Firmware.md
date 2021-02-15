@@ -8,6 +8,15 @@ In the precompiled firmware folder I have provided a few of the most common conf
 As it has already been very well documented I am not going to go over the whole process of compiling your own firmware, but I will link a popular video on how to compile firmware for the Ender 3 V2. Of course instead of downloading the main marlin firmware you will need to clone my GitHub branch and edit that. 
 [Creality ENDER 3 V2 - How To EDIT & UPLOAD New Firmware](https://www.youtube.com/watch?v=y87P7K5DTMU)
 
+#### If you already have a configuration file, these are the setting that need to be added for full functionality
+Configuration.h
+
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Preheat%20Constants.jpg) *A fifth constant can be added
+
+Configuration_adv.h
+
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Configuration_adv.jpg)
+
 ### Flashing the Firmware to Your Printer
 While the video linked above does go over how to flash firmware to the Ender 3 V2, I'll leave a quick step by step here as it's pretty simple.
 * Put your firmware file (.bin) onto an SD card
