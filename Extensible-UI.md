@@ -11,4 +11,4 @@ A lot of the benefits ExtUI are to do with how it is coded. The original code fo
 
 #### Features:
 
-Due to the fact that ExtUI allows much better implementation of Marlin functions into the display, the new firmware behaves much more like other popular LCDs. This includes status updates in the status are for Marlin events and M117 messages as well as a more robust popup system, especially for user confirm actions such as M0 and M600 commands.
+Due to the fact that ExtUI allows much better implementation of Marlin functions into the display, the new firmware behaves much more like other popular LCDs. This includes status updates in the status area for Marlin events and M117 messages as well as a more robust popup system, especially for user confirm actions such as M0 and M600 commands.
