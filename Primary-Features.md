@@ -1,5 +1,5 @@
 # Primary Features
-###  This firmware implements quite a few additional feature that the stock firmware lacks:
+###  This firmware implements quite a few additional features that the stock firmware lacks:
 
 
 ***
