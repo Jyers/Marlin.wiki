@@ -7,6 +7,7 @@ In the precompiled firmware folder I have provided a few of the most common conf
 ### Self Compiled
 As it has already been very well documented I am not going to go over the whole process of compiling your own firmware, but I will link a popular video on how to compile firmware for the Ender 3 V2. Of course instead of downloading the main marlin firmware you will need to clone my GitHub branch and edit that. 
 [Creality ENDER 3 V2 - How To EDIT & UPLOAD New Firmware](https://www.youtube.com/watch?v=y87P7K5DTMU)
+#### Note for those with 4.2.7 boards: Replace MOTHERBOARD BOARD_CREALITY_V4 with MOTHERBOARD BOARD_CREALITY_V427
 
 #### If you already have a configuration file, these are the setting that need to be added for full functionality
 Configuration.h
