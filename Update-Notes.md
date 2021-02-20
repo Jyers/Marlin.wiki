@@ -1,4 +1,4 @@
-#### As this firmware is constantly being modified to fix bugs and add feature, there aren't necessarily large "Releases" to document. So instead what I will do is document important changes here with dates in a kind of structured log. That way if you want to know what you would be getting by updating to the latest version, you can simply look back at all the changes since the last date you flashed the firmware. I will also label these changes with a build number which can be found in the info menu of the display in case you do not remember when you last updated.
+#### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
 ## 2/17/2021 v1.1 - Major Fixes
 * Fixed M73 print progress bug
