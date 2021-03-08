@@ -1,6 +1,6 @@
 ## About the Different Configurations
 
-### Default-NoProbe
+### Default
 This configuration if for stock, or almost stock setups. With no bed probe or form of leveling whatsoever, this is the config if you want the closest experience to the stock firmware, with the least additional features.
 
 ### BL-Touch
