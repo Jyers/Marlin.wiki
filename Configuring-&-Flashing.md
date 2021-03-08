@@ -3,7 +3,9 @@ Compiling your own firmware may seem like a daunting prosses, but there are many
 
 ### Precompiled Options
 In the [GitHub releases section](https://github.com/Jyers/Marlin/releases) I have provided a few of the most common configurations that I have already compiled for you in the case you don't want to compile your own. The file names explain what configuration they are for. Default for basically stock settings, Manual Mesh if you want bed leveling without a probe, BL Touch if you have a probe, etc. They also have different variants relating to grid size for leveling, HS for high speed probing, and v4/v427 for board version.
-##### Note: You do not need to flash the screen at this time, only the printer firmware needs to be flashed
+
+### Screen Flashing
+From v1.2.0 on, there is now the option to flash the screen to enable the use of custom icons specifically for this firmware. The organization of the flashing tools and assets is still underway and this section will be updated to detail the process for flashing your display with a new DWIN_SET.
 
 ### Self Compiled
 As it has already been very well documented I am not going to go over the whole process of compiling your own firmware, but I will link a popular video on how to compile firmware for the Ender 3 V2. Of course instead of downloading the main marlin firmware you will need to clone my GitHub branch and edit that. 
