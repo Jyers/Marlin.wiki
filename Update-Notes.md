@@ -1,5 +1,21 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 3/8/2021 v1.2.1 - Important UBL Fixes
+* Fixed Auto Tilt Popup Freezing
+* Fixed Mesh View Back Issue
+
+## 3/7/2021 v1.2.0 - UBL and Major Additions
+* Added UBL Functionality and Menus
+* Fixed Filament Runout Popup Issue
+* Added UI Checkbox for Toggles
+* Fixed SD Print Filename Issue
+* Disabled Mesh when Manual Leveling
+* New Advanced Menu Options
+* __h__m Time Format Setting
+* New Preheat Manager for E Moves and Filament Change
+* Filament Change Support in Precompiled FW
+* Filament Runout Support in Precompiled FW
+
 ## 2/22/2021 v1.1.1 - Config Additions and Minor Fixes
 * Extruder item in move menu now resets on menu draw and item click
 * Fixed version number format in info menu
