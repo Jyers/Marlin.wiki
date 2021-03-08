@@ -16,7 +16,7 @@ Configuration.h
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Preheat%20Constants.jpg)
 ##### *A fifth constant can be added
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Display%20Config.jpg)
-##### *Make sure to uncomment #define DWIN_CREALITY_LCD
+##### *Make sure to comment #define DWIN_CREALITY_LCD
 
 Configuration_adv.h
 
