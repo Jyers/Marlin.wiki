@@ -6,6 +6,7 @@ In the [GitHub releases section](https://github.com/Jyers/Marlin/releases) I hav
 
 ### Screen Flashing
 From v1.2.0 on, there is now the option to flash the screen to enable the use of custom icons specifically for this firmware. The organization of the flashing tools and assets is still underway and this section will be updated to detail the process for flashing your display with a new DWIN_SET.
+##### Note: Screen flashing will never be required, custom icons will simply be substituted with existing ones if you have not flashed your screen
 
 ### Self Compiled
 As it has already been very well documented I am not going to go over the whole process of compiling your own firmware, but I will link a popular video on how to compile firmware for the Ender 3 V2. Of course instead of downloading the main marlin firmware you will need to clone my GitHub branch and edit that. 
