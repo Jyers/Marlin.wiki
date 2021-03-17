@@ -1,5 +1,16 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 3/17/2021 v1.2.2 - Fixes and Improvements
+* Added Support for Displaying Filename During Host Print
+* Added Meatpack Gcode Compression Support
+* Increased UBL Mesh Inset
+* Increased UBL Move Speed
+* Fixed Preheat Hotend Menu Issues
+* Fixed UBL Microstep Options
+* Fixed Serial Connection Issue
+* Fixed PID Tuning Popups Freezing
+* Require Homing after Disabling Steppers
+
 ## 3/8/2021 v1.2.1 - Important UBL Fixes
 * Fixed Auto Tilt Popup Freezing
 * Fixed Mesh View Back Issue
