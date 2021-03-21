@@ -1,5 +1,3 @@
-#### While non of these settings are mandatory for printing with OctoPrint, most are recommended if you want the full set of OctoPrint-specific features included in this firmware.
-
 ## Plugins
 ### Progress and Time Remaining
 To update the progress bar and time remaining on the printer display during an OctoPrint job, you need a plugin that sends M73 commands to the printer. A common plugin for this purpose is "M73 Progress"
