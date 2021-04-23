@@ -1,5 +1,30 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 4/18/2021 v1.3.1 - New Settings and Minor Fixes
+* Added Custom Color Themes
+* Added PID Value Inputs
+* Added XY Home Offset Menu
+* Added Beeper Disable Option
+* Added Live Option to Move Menu
+* Enabled Support for EEPROM Editor Plugin
+* Fixed Manual Leveling for Larger Beds
+* Improved Backlight Off Handling
+* Fixed Percent and Time Remaining on Print Finish
+* Fixed Minimum Bed Temp Setting
+
+## 4/6/2021 v1.3.0 - New Settings and Major Fixes
+* Added LCD Brightness Control
+* Added PID Autotune Menu
+* Fixed Flowrate Adjustment
+* Added Previous Value Option to Manual Mesh
+* Fixed Probing Margins for BL Touch
+* Enabled Emergency Parser
+* Disabled Leveling in Affected Menus
+* Added Z Pos Setting to Manual Leveling Menu
+* Added ABL Leveling Confirmation
+* Fixed Max X Position in Probe Configs
+* Added UBL Preheat Before Probing
+
 ## 3/17/2021 v1.2.2 - Fixes and Improvements
 * Added Support for Displaying Filename During Host Print
 * Added Meatpack Gcode Compression Support
