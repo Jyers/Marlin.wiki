@@ -1,5 +1,17 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 5/2/2021 v1.3.2 - Universal Leveling Menu and Minor Fixes
+* Dedicated Leveling Menu for all Leveling Configs
+* Guided Leveling for Manual UBL
+* New Probe Menu with M48 Option
+* Updated Thermal Runaway Settings
+* Enabled Print Counter
+* Added Degree Symbol to Temps
+* Beeper Setting Saved to EEPROM
+* UI Color Theme Additions
+* Added Filament Change Confirm to Tune Menu
+* Fixed Percent on SD Print Finish
+
 ## 4/18/2021 v1.3.1 - New Settings and Minor Fixes
 * Added Custom Color Themes
 * Added PID Value Inputs
