@@ -19,11 +19,12 @@ Configuration.h
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Preheat%20Constants.jpg)
 ##### *A fifth constant can be added
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Display%20Config.jpg)
-##### *Make sure to comment #define DWIN_CREALITY_LCD
 
 Configuration_adv.h
 
 ![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Configuration_adv.jpg)
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Configuration_adv2.jpg)
+##### *Note the addition of DWIN_CREALITY_LCD to the conditionals
 
 ### Flashing the Firmware to Your Printer
 While the video linked above does go over how to flash firmware to the Ender 3 V2, I'll leave a quick step by step here as it's pretty simple.
