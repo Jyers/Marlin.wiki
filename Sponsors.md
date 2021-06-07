@@ -16,6 +16,8 @@ Tibor Szolár | spinnermaster | IamT00T | Myron Wheeler | Doug Walmsley
 
 Steve Moore | itsRouteburn | Marko Samirić | Douglas LeRoy | Joseph Clifford
 
+Nathaniel Pellegrino
+
 
 ***
 
