@@ -1,5 +1,7 @@
 #### It is thanks to my gracious supporters that I am able to put so much time into making this firmware the best it can be!
 
+***
+
 # Vendors
 
 ###  [Fabreeko](https://www.fabreeko.com/)
