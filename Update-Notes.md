@@ -1,5 +1,26 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 6/6/2021 v1.3.4 - Important Fixes and Small Additions
+* Fixed Powerloss Recovery
+* Fixed Pause Print Heater Timeout Issue
+* Fixed Preheat Menu for E Move
+* Improved Preheat Menu Functionality
+* Updated Gotcha Icon Pack
+
+## 5/23/2021 v1.3.3 - Framework Changes and Minor Additions
+* Big Framework Change (#807)
+* New Preheat Mode Selector
+* Added Coordinate Blink if not Homed
+* Added Dedicated Homing Menu
+* Improved the Beeper Disable Option
+* Added Linear Advance Support to Source
+* Ensured Homing Before Leveling
+* Re-added "Next Point" to Manual Tuning
+* Added multiple Mesh Support for UBL
+* Added "Purge More" Option to Filament Change
+* Improved Menu Error Handling
+* Tuned Thermal Protection Values to Reduce Errors
+
 ## 5/2/2021 v1.3.2 - Universal Leveling Menu and Minor Fixes
 * Dedicated Leveling Menu for all Leveling Configs
 * Guided Leveling for Manual UBL
