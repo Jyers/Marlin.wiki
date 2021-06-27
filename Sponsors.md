@@ -18,6 +18,8 @@ Steve Moore | itsRouteburn | Marko Samirić | Douglas LeRoy | Joseph Clifford
 
 Nathaniel Pellegrino | Matt Mihalko | Rihards Zamoidiks | Joey Bourg
 
+Bob Marley | Dennis Tucker | Matej Rifelj | Lucas Curtis | James Jennison
+
 
 ***
 
