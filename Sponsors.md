@@ -16,11 +16,11 @@ Tibor Szolár | spinnermaster | IamT00T | Myron Wheeler | Doug Walmsley
 
 Steve Moore | itsRouteburn | Marko Samirić | Douglas LeRoy | Joseph Clifford
 
-Tristan Cook
-
 Nathaniel Pellegrino | Matt Mihalko | Rihards Zamoidiks | Joey Bourg
 
 Bob Marley | Dennis Tucker | Matej Rifelj | Lucas Curtis | James Jennison
+
+Tristan Cook
 
 
 ***
