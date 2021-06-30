@@ -8,7 +8,7 @@
 
 # Patrons
 
-Kenneth Crabtree | Bryan Vines | Yelig-Nar | JamoTyts | Phill Midgley
+Tom Blomfield | Bryan Vines | Yelig-Nar | JamoTyts | Phill Midgley
 
 David Armour | Scott Larson | Nigel Norman | Dean Hintz | Martijn
 
@@ -20,7 +20,7 @@ Nathaniel Pellegrino | Matt Mihalko | Rihards Zamoidiks | Joey Bourg
 
 Bob Marley | Dennis Tucker | Matej Rifelj | Lucas Curtis | James Jennison
 
-Tristan Cook
+Tristan Cook | Michael Murphy | Anders Lööv | Ihsan Tokman
 
 
 ***
