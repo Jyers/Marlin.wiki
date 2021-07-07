@@ -20,7 +20,9 @@ Nathaniel Pellegrino | Matt Mihalko | Michael Deaton | Joey Bourg
 
 Bob Marley | Dennis Tucker | Matej Rifelj | Lucas Curtis | James Jennison
 
-Tristan Cook | Michael Murphy | Anders Lööv | Ihsan Tokman
+Tristan Cook | Michael Murphy | Anders Lööv | Ihsan Tokman | Equalizor
+
+Names12
 
 
 ***
