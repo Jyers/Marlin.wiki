@@ -16,9 +16,9 @@ As it has already been very well documented I am not going to go over the whole 
 #### If you already have a configuration file, these are the setting that need to be added for full functionality
 Configuration.h
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Preheat%20Constants.jpg)
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Preheat%20Constants.jpg)
 ##### *A fifth constant can be added
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/Display%20Config.jpg)
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Display%20Config.jpg)
 
 Configuration_adv.h
 
