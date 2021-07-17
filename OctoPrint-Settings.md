@@ -6,8 +6,8 @@ To increase the amount of data you can display during a print, there is an M117 
 
 ## Error Handling
 This section helps to avoid random/strange printer errors, particularly M112
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/OctoPrint_Behavior.jpg)
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/OctoPrint_Behavior.jpg)
 
 ## GCODE Scripts
 These settings are required to ensure the print screen behaves properly during OctoPrint jobs.
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_Extensible_UI/Images/OctoPrint.jpg)
+![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/OctoPrint.jpg)
