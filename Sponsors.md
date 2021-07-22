@@ -16,7 +16,7 @@ Tibor Szolár | spinnermaster | IamT00T | Myron Wheeler | Doug Walmsley
 
 Steve Moore | itsRouteburn | Marko Samirić | Douglas LeRoy | Joseph Clifford
 
-Nathaniel Pellegrino | Matt Mihalko | Michael Deaton | Joey Bourg
+Nathaniel Pellegrino | Matt Mihalko | Joey Bourg | James Mchillip
 
 Bob Marley | Dennis Tucker | Matej Rifelj | Lucas Curtis | James Jennison
 
@@ -24,8 +24,13 @@ Tristan Cook | Michael Murphy | Anders Lööv | Ihsan Tokman | Equalizor
 
 Names12 | Slayde | Adam Wellington | Thys Croukamp | Benjamin D Van Deest
 
-Robert Bajorek
+Robert Bajorek | Patrick Hume | Graham | Damien Gibson | Brandon Vickers
 
+Brent | Bruce Boyle | Scott Green | Paul Cornwell | Bruno Furtado
+
+Joe Golson | Rick Senra | Key Edstrand | Chuck Hellebuyck | Christian Wernung
+
+Jamie Thompson 
 
 ***
 
