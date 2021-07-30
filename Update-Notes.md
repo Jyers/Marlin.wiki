@@ -1,5 +1,15 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 7/29/2021 v1.3.5 - New Additions and Important Fixes
+* Fix for Z Offset Adjustment with No Probe Configs
+* Fixed all Regression from Upstream
+* Tuned Temp Watch Settings to Reduce Errors
+* Improved Floating Point Number Display
+* Fixed Build Version
+* Improved Host Prompt Response Handling
+* Added Probe Assisted Tramming
+* Fixed Issues with Mesh Slot Resetting
+
 ## 6/6/2021 v1.3.4 - Important Fixes and Small Additions
 * Fixed Powerloss Recovery
 * Fixed Pause Print Heater Timeout Issue
