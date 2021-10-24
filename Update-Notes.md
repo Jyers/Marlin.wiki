@@ -1,5 +1,14 @@
 #### Release notes and precompiled bins can also be found here: [Releases](https://github.com/Jyers/Marlin/releases)
 
+## 10/24/2021 v2.0.0 - A New Horizon
+* Repo Now 100% Based on Upstream bugfix-2.0.x
+* Updated to Latest Marlin Source
+* New Keyboard System
+* Added Configurable Host Action Commands
+* Fixed Assisted Tramming Center Point
+
+**Important:** This release may have some major bugs carried over from upstream, nothing should be game-breaking, but be aware of this before you decide to update. For some it may be better to wait for the next release.
+
 ## 7/29/2021 v1.3.5 - New Additions and Important Fixes
 * Fix for Z Offset Adjustment with No Probe Configs
 * Fixed all Regression from Upstream
