@@ -16,14 +16,14 @@ As it has already been very well documented I am not going to go over the whole 
 #### If you already have a configuration file, these are the setting that need to be added for full functionality
 Configuration.h
 
-![](https://github.com/Jyers/Marlin/blob/bugfix-/Images/Preheat%20Constants.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Preheat%20Constants.jpg)
 ##### *A fifth constant can be added
-![](https://github.com/Jyers/Marlin/blob/bugfix-/Images/Display%20Config.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Display%20Config.jpg)
 
 Configuration_adv.h
 
-![](https://github.com/Jyers/Marlin/blob/bugfix-/Images/Configuration_adv.jpg)
-![](https://github.com/Jyers/Marlin/blob/bugfix-/Images/Configuration_adv2.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Configuration_adv.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Configuration_adv2.jpg)
 ##### *Note the addition of DWIN_CREALITY_LCD to the conditionals
 
 ### Flashing the Firmware to Your Printer
