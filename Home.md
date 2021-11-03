@@ -6,4 +6,4 @@
 * To allow the screen to tie into base marlin features
 * To bring an overall better experience for V2 users
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Main%20Menu.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Main%20Menu.jpg)
