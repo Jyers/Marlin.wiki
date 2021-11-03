@@ -7,7 +7,7 @@
 #### ~ Manual Leveling Menu ~
 * Menu items to move the nozzle to the four corners and the middle in order to level the bed using the leveling knobs
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Manual%20Leveling.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Manual%20Leveling.jpg)
 
 
 ***
@@ -19,7 +19,7 @@
 * Microstep buttons allow for incrementally moving the z axis just 0.01mm
 * Z offset control and microstepping are also available in the tune menu
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Z%20Offset.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Z%20Offset.jpg)
 
 
 ***
@@ -31,7 +31,7 @@
 * Preheat settings can also be adjusted on screen in Control>Temperature>'preheat-label'
 * Preheat mode allows you to select regular preheat or bed only, for cleaning/leveling
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Preheat%20Menu.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Preheat%20Menu.jpg)
 
 
 ***
@@ -43,7 +43,7 @@
 * From the menu you can choose to load, unload, or change filament based on M600/M701/M702 commands
 * The change filament option is also available from the tune menu
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Filament%20Change.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Filament%20Change.jpg)
 
 
 ***
@@ -53,7 +53,7 @@
 * Currently the advanced options menu contains items for adjusting the probe to nozzle xy offsets
 * In the future this should be home to many advanced configuration settings and options
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Advanced%20Options.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Advanced%20Options.jpg)
 
 
 ***
@@ -65,4 +65,4 @@
 * If these setting are configured the info tile on the main menu will be replace with the leveling menu
 * The leveling menu allows you to adjust the Z position for each point in the grid to create a leveling mesh
 
-![](https://github.com/Jyers/Marlin/blob/Ender_3_V2_JyersUI/Images/Mesh%20Leveling.jpg)
+![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/Mesh%20Leveling.jpg)
