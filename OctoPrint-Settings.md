@@ -10,4 +10,39 @@ This section helps to avoid random/strange printer errors, particularly M112
 
 ## GCODE Scripts
 These settings are required to ensure the print screen behaves properly during OctoPrint jobs.
+### Before print job starts
+
+```gcode
+;Jyers gcode
+M75 ;Start Print Job on Display
+M117 <F>{{ event.name }} ;Send Filename to Display
+```
+
+### After print job completes
+
+```gcode
+;Jyers gcode
+M77 ;Stop Print Job on Display
+```
+
+### After print job is cancelled
+
+```gcode
+;Jyers code
+M77 ;Stop Print Job on Display
+```
+
+### After print job is paused
+
+```gcode
+;Jyers code
+M76 ;Pause Print Job on Display
+```
+
+### Before print job is resumed
+
+```gcode
+;Jyers code
+M75 ;Start Print Job on Display
+```
 ![](https://github.com/Jyers/Marlin/blob/bugfix-JyersUI/Images/OctoPrint.jpg)
